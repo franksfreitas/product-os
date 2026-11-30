@@ -1,0 +1,12 @@
+# Artefatos gerados pelos scripts
+product-os/indices/.db/
+projects/auditorias/
+
+# Código de produção e worktrees nunca vão para este repositório
+codebase/
+
+# Ambiente local
+node_modules/
+.env
+.env.*
+.DS_Store

@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node .gemini/hooks/stop_guardrail_hook.js",
+            "timeout": 5000
+          }
+        ]
+      }
+    ]
+  }
+}
